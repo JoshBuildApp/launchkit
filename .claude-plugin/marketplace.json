@@ -1,0 +1,15 @@
+{
+  "name": "launchkit",
+  "owner": { "name": "Guy Avnaim" },
+  "metadata": {
+    "description": "LaunchKit — everything Claude Code needs to build and ship a real website.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "launchkit",
+      "source": "./",
+      "description": "Build and launch a complete website: planning, design, UI/UX, frontend, SEO, accessibility, legal. Works worldwide, with first-class Israel support."
+    }
+  ]
+}
