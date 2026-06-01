@@ -42,6 +42,24 @@ You are helping build a real website that ships. Move through phases. Pull the m
 
 Every skill has a **Global default** and a **🇮🇱 Israel** section. If the user is in Israel or building in Hebrew, apply the Israel section (RTL, Hebrew fonts, IS 5568 accessibility law, Israeli privacy law, local payments). Otherwise the global default is enough. When unsure, ask: "Who's this site for — Israel, worldwide, or both?"
 
+## 🔌 Installed skill arsenal — delegate, don't reinvent
+
+LaunchKit is a conductor. When a phase needs depth, **invoke the specialized skill** instead of working from memory. If a skill below isn't installed, fall back to the module's own guidance.
+
+- **Plan** — `brainstorming` · `writing-plans` · `prompt-pro` (specs for Lovable/Cursor/v0) · 🇮🇱 `israeli-product-launch`, `shabbat-aware-scheduler`
+- **Design** — `frontend-design` · `brand-guidelines` · `theme-factory` · 🇮🇱 `israeli-ui-design-system`, `hebrew-tailwind-preset`
+- **UI/UX** — `frontend-design` · `mobile-first-responsive` · `accessibility-audit` · 🇮🇱 `hebrew-rtl-best-practices`, `israeli-phone-formatter`, `israeli-id-validator`, `israeli-address-autocomplete`
+- **Frontend** — `frontend-design` · `mastering-typescript` · `mobile-first-responsive` · 🇮🇱 `hebrew-tailwind-preset`, `hebrew-rtl-best-practices`, `hebrew-i18n`
+- **Backend & data** *(no module yet — delegate)* — `supabase` · `react-supabase-patterns` · 🇮🇱 `israeli-postgres-toolkit`
+- **Payments** *(delegate)* — 🇮🇱 `cardcom-payment-gateway`, `green-invoice` (Israeli invoices & receipts)
+- **Accessibility** — `accessibility-audit` · 🇮🇱 `israeli-accessibility-compliance`
+- **Performance & testing** *(delegate)* — `web-performance` · `webapp-testing` · `test-driven-development` · `code-review` · `systematic-debugging` · `verification-before-completion`
+- **SEO** — `seo-geo-aeo` · `distribb` · 🇮🇱 `hebrew-seo-geo-toolkit`, `israeli-content-marketing`
+- **Marketing & social** *(delegate)* — `distribb` · `hebrew-content-writer` · 🇮🇱 `israeli-content-marketing`, `israeli-paid-ads`, `israeli-social-content`, `israeli-email-sequences`, `israeli-whatsapp-business`
+- **Deploy & CI** *(delegate)* — `smart-deploy` · `mastering-git` · `finishing-a-development-branch` · 🇮🇱 `github-actions-il` (Shabbat deploy-freeze)
+- **Legal** — `legal-terms` · `legal-privacy` · `legal-review`/`legal-risks`/`legal-missing` · 🇮🇱 `israeli-privacy-shield`, `israeli-ecommerce-compliance`, `hebrew-legal-research`, `israeli-cyber-regulations`
+- **Docs & content** *(delegate)* — `doc-coauthoring` · `docx` · `pdf` · 🇮🇱 `hebrew-document-generator`
+
 ## Golden rules
 
 - Ship small and real. A live 3-page site beats a perfect unfinished one.

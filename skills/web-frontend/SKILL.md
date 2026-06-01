@@ -43,6 +43,15 @@ Turn the design into clean, fast, maintainable code. Principles first — they o
 - Wrap LTR runs (phone numbers, English, code) with `dir="ltr"` / `<bdi>` so they don't scramble inside Hebrew.
 - For bilingual sites, drive `dir` and `lang` off the active locale (see v3 `web-i18n-rtl`).
 
+## 🔌 Power-ups (installed skills)
+- `frontend-design` — high-quality component and page code.
+- `mastering-typescript` — type-safe patterns, no loose `any`.
+- `mobile-first-responsive` — the responsive layout system.
+- `react-supabase-patterns` + `supabase` — if the site has auth, a database, or real-time data.
+- Quality gates: `test-driven-development`, `code-review`, `webapp-testing`, `systematic-debugging`, `verification-before-completion`.
+- Branch hygiene: `mastering-git`, `finishing-a-development-branch`.
+- 🇮🇱 `hebrew-tailwind-preset`, `hebrew-rtl-best-practices`, `hebrew-i18n`, `israeli-postgres-toolkit` (Hebrew text indexing, ₪, Asia/Jerusalem).
+
 ## Checklist
 - [ ] Stack matches the spec and the maintainer
 - [ ] Semantic HTML, one ordered heading structure

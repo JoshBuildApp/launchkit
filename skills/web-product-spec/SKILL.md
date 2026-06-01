@@ -32,6 +32,13 @@ Answer these, in order. Don't skip.
 - If you'll sell or collect personal data, the site will need Israeli legal pages and likely an accessibility statement — flag it now so it's not a surprise at launch (see `web-legal`, `web-accessibility`).
 - Decide payment reality early if selling: Israeli gateways (Cardcom, Tranzila, Grow/Meshulam) vs. global (Stripe). Affects checkout design.
 
+## 🔌 Power-ups (installed skills)
+Pull these in when they fit (skip any you don't have):
+- `brainstorming` — explore intent and requirements before locking scope.
+- `writing-plans` — turn the spec into a step-by-step build plan.
+- `prompt-pro` — if building through an AI tool (Lovable, Cursor, v0), craft the build prompt.
+- 🇮🇱 `israeli-product-launch` (launching to the Israeli market), `shabbat-aware-scheduler` (timeline around Shabbat/chagim).
+
 ## Checklist
 - [ ] One named primary audience
 - [ ] One main goal + one measurable success metric

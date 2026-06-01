@@ -46,6 +46,12 @@ Design the experience, not just the screens. Every interaction should feel obvio
 - **Local formats**: Israeli phone (`05X-XXXXXXX`), Israeli ID (`teudat zehut`, 9 digits with check digit), date format `DD/MM/YYYY`, currency ₪.
 - Mixed content: phone numbers and English are LTR inside RTL — wrap them so they don't scramble.
 
+## 🔌 Power-ups (installed skills)
+- `frontend-design` — polished, usable components.
+- `mobile-first-responsive` — touch targets, safe areas, viewport handling.
+- `accessibility-audit` — keep interactions usable for everyone.
+- 🇮🇱 `hebrew-rtl-best-practices` (RTL flows), `israeli-ui-design-system`, and for form fields: `israeli-phone-formatter`, `israeli-id-validator`, `israeli-address-autocomplete`.
+
 ## Checklist
 - [ ] Clear nav: where am I / where can I go / how to get back
 - [ ] One primary action per screen

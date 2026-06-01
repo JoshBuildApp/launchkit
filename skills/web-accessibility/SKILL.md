@@ -44,6 +44,10 @@ Build it so everyone can use it — by keyboard, by screen reader, with low visi
 - Hebrew screen-reader support: correct `lang="he"` and `dir="rtl"`, logical reading order in RTL, test with NVDA/JAWS/VoiceOver in Hebrew.
 - Non-compliance carries real legal/financial exposure — treat it as a launch blocker, not a nice-to-have. (For the statement's legal wording, see `web-legal`.)
 
+## 🔌 Power-ups (installed skills)
+- `accessibility-audit` — WCAG 2.1 AA patterns for React (semantic HTML, ARIA, keyboard, contrast).
+- 🇮🇱 `israeli-accessibility-compliance` — IS 5568, the legally required accessibility statement, Hebrew screen-reader testing. Pair with `github-actions-il` to gate IS-5568 checks in CI.
+
 ## Checklist
 - [ ] Semantic HTML + landmarks + skip link
 - [ ] Full keyboard operability, visible focus, no traps

@@ -45,6 +45,11 @@ Help search engines (and AI search) understand and surface the site. Most wins a
 - Google.co.il + Hebrew is the main game, but don't forget English pages can rank internationally if you serve both.
 - Hreflang tags if you publish the same content in Hebrew and English.
 
+## 🔌 Power-ups (installed skills)
+- `seo-geo-aeo` — run a full SEO + GEO (AI search) + AEO audit on the URL.
+- `distribb` — keyword research, content publishing, backlinks, internal linking.
+- 🇮🇱 `hebrew-seo-geo-toolkit` (Google.co.il, Hebrew keywords, AI engines), `israeli-content-marketing` (Hebrew SEO content + Israeli tech media).
+
 ## Checklist
 - [ ] Unique title + meta description per page
 - [ ] One `<h1>`; clean URLs; canonical tags

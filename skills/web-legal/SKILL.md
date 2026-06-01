@@ -41,6 +41,11 @@ Cover the legal basics so launch doesn't become a liability. Structure and promp
 - **Accessibility statement** is also legally required (see `web-accessibility` / IS 5568) — it's part of your launch legal set.
 - Cross-border data transfer rules apply if data leaves Israel (common with US cloud/SaaS).
 
+## 🔌 Power-ups (installed skills)
+- `legal-terms` (GDPR/CCPA Terms of Service), `legal-privacy` (privacy policy).
+- Contract review when needed: `legal-review`, `legal-risks`, `legal-missing`, `legal-compare`, `legal-plain`, `legal-negotiate`, `legal-nda`.
+- 🇮🇱 `israeli-privacy-shield` (Privacy Law + Amendment 13, database registration), `israeli-ecommerce-compliance` (Consumer Protection, returns, cookie consent), `hebrew-legal-research`, `israeli-cyber-regulations`, `israeli-ai-compliance-kit`.
+
 ## Checklist
 - [ ] Privacy Policy live (covers all data + processors)
 - [ ] Terms of Service live

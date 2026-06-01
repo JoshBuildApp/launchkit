@@ -39,6 +39,12 @@ Make it look intentional, not decorated. Good web design is mostly restraint and
 - Don't center long Hebrew paragraphs — right-align.
 - If bilingual (Hebrew + English), test both; mixed LTR/RTL lines (numbers, English brand names inside Hebrew) need care.
 
+## 🔌 Power-ups (installed skills)
+- `frontend-design` — distinctive, production-grade UI that avoids the generic AI look.
+- `brand-guidelines` — apply a real brand color + type system to artifacts.
+- `theme-factory` — preset or generated themes for landing pages and artifacts.
+- 🇮🇱 `israeli-ui-design-system` (RTL-first components + Hebrew typography), `hebrew-tailwind-preset` (Tailwind RTL + Hebrew font stacks).
+
 ## Checklist
 - [ ] 1 primary color + neutrals + 1 CTA accent
 - [ ] ≤ 2 typefaces, defined type scale

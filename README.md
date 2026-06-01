@@ -42,6 +42,20 @@ That's it. Next time you ask Claude to build or launch a website, the right skil
 
 ---
 
+## Composes with your other skills
+
+LaunchKit is a **conductor**, not a walled garden. Each skill knows which specialized skills to delegate to when depth is needed:
+
+- **Design** → `frontend-design`, `brand-guidelines`, `theme-factory`
+- **SEO** → `seo-geo-aeo`, `distribb`
+- **Accessibility** → `accessibility-audit`
+- **Code** → `mastering-typescript`, `react-supabase-patterns`, `supabase`
+- **Legal** → `legal-terms`, `legal-privacy`
+
+Building for **Israel**? It also reaches for the Hebrew/Israeli set when installed: `israeli-ui-design-system`, `hebrew-tailwind-preset`, `hebrew-rtl-best-practices`, `hebrew-seo-geo-toolkit`, `israeli-accessibility-compliance`, `israeli-privacy-shield`, `israeli-ecommerce-compliance`, `cardcom-payment-gateway`, `green-invoice`, and more.
+
+Skills it references but you haven't installed are simply skipped — LaunchKit falls back to its own built-in guidance. **Companion skills are recommendations, not hard dependencies.**
+
 ## How it works
 
 Each skill is a folder under `skills/` with a `SKILL.md`. The frontmatter `description` tells Claude *when* to load it; the body is the actual guidance. The `launchkit` router skill orchestrates the phases and points Claude at the specialized skills.
