@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "Build and launch a complete website with Claude Code — planning, design, UI/UX, frontend code, SEO, accessibility, and legal. Global-ready with first-class Israel support (Hebrew/RTL, Israeli law).",
   "author": { "name": "Guy Avnaim" },
-  "homepage": "https://github.com/<your-github-username>/launchkit",
-  "repository": "https://github.com/<your-github-username>/launchkit",
+  "homepage": "https://github.com/JoshBuildApp/launchkit",
+  "repository": "https://github.com/JoshBuildApp/launchkit",
   "license": "MIT",
   "keywords": [
     "website",

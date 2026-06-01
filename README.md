@@ -11,8 +11,8 @@ Works for any website, anywhere. Every skill ships with a **Global** default **a
 ## Install
 
 ```bash
-# 1. Add the marketplace (replace with your GitHub path)
-/plugin marketplace add <your-github-username>/launchkit
+# 1. Add the marketplace
+/plugin marketplace add JoshBuildApp/launchkit
 
 # 2. Install the plugin
 /plugin install launchkit@launchkit
